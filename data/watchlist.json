@@ -48204,12 +48204,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "andy-wells-73",
-    "repo": "microsoft-outlook-desktop",
-    "first_seen": "2026-11-15",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "leandrodaf",
     "repo": "3d-new-era-ai",
     "first_seen": "2026-11-15",
@@ -49952,6 +49946,156 @@
   {
     "owner": "ZingerLittleBee",
     "repo": "Heeler",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "LetsFG",
+    "repo": "LetsFG",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Zfinix",
+    "repo": "another",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "oss-invisible",
+    "repo": "playwright_mcp",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ZhuLinsen",
+    "repo": "alphasift",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "nhadaututtheky",
+    "repo": "neural-memory",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "runeBl4z3",
+    "repo": "seedance-2-5-api-sdk",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "mh-mobile",
+    "repo": "RoamRun",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "viticci",
+    "repo": "MacRemote",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "CodeGeek04",
+    "repo": "agent-desktop-fleet",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Knight60",
+    "repo": "ArcGIS-Pro-MCP",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "asdfasdfasdfdsa",
+    "repo": "bnjd",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "AlphaGBM",
+    "repo": "investment-masters",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "SamuelZ12",
+    "repo": "research-sources",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "LuminaBench",
+    "repo": "lumina-sfx",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "obielin",
+    "repo": "skillshield",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "android2linux",
+    "repo": "android2linux",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "shnfatih-hash",
+    "repo": "devlet-arsivleri-soykutugu",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "eyed-labs",
+    "repo": "sussurro",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "renanmoretto",
+    "repo": "finbr",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Sigmanih",
+    "repo": "SigmaAIStudio",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "pierridotite",
+    "repo": "reponebula",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "unbreaking-lab",
+    "repo": "blunderbuss",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "b1rdmania",
+    "repo": "premortem",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "cbrock84",
+    "repo": "headcount",
+    "first_seen": "2026-11-28",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "ngocanhnckh",
+    "repo": "renderlint",
     "first_seen": "2026-11-28",
     "source": "search:topic:claude-code"
   }
