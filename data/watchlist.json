@@ -47628,60 +47628,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "tiobeharxi1987",
-    "repo": "blender-ai-copilot-flow",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "baiblinocun1986",
-    "repo": "blender-ai-copilot-hub",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "precygtrucqui1981",
-    "repo": "blender-ai-copilot-lab",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "credoksopho1984",
-    "repo": "blender-ai-copilot-studio",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "fumbdendade19718",
-    "repo": "blender-ai-copilot-desk",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "findavoulot1973",
-    "repo": "Blender-AI-MCP-Suite",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "Doug-218",
-    "repo": "blender-ai-copilot-forge",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "benzgasfuncring197110",
-    "repo": "blender-ai-copilot-bridge",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "zovulrira1974",
-    "repo": "blender-ai-copilot-assets",
-    "first_seen": "2026-11-13",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "ythx-101",
     "repo": "x-tweet-fetcher",
     "first_seen": "2026-11-13",
@@ -47910,91 +47856,7 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "Meteorzipartition",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Nexusgrucontrol",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Momentumfecloak",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "MindSamuraiSky",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "massswanball",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "ProtonDonorLure",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "Sightsaintconverter",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Navyzorsteal",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Plateyedome90",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Meteornyuspeed",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Mergeshaloot",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "Moatpemanacle",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "NanoGeninMove",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "optichokagecharm",
-    "repo": "GitHub-Copilot-app",
-    "first_seen": "2026-11-14",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "OfficialKind",
     "repo": "GitHub-Copilot-app",
     "first_seen": "2026-11-14",
     "source": "search:topic:agent-skills"
@@ -50046,12 +49908,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "shnfatih-hash",
-    "repo": "devlet-arsivleri-soykutugu",
-    "first_seen": "2026-11-28",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "eyed-labs",
     "repo": "sussurro",
     "first_seen": "2026-11-28",
@@ -50097,6 +49953,108 @@
     "owner": "ngocanhnckh",
     "repo": "renderlint",
     "first_seen": "2026-11-28",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "yoslo59",
+    "repo": "TRELLIS-Studio",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "V-T-V",
+    "repo": "reins",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "h3ma209",
+    "repo": "Blitz",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "1mrnewton",
+    "repo": "cutlass",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "htrftygbyun",
+    "repo": "ftgu",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "digitalsamba",
+    "repo": "agent-video-toolkit",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "dryforge-ai",
+    "repo": "dryforge-plugin",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "scrolltide",
+    "repo": "ai-studio-skill",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "motionvideohq",
+    "repo": "motionvideo.xyz",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "luomufanye-cloud",
+    "repo": "draftseal",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "cgxopen",
+    "repo": "AgentEd",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "matheusmongarde",
+    "repo": "cara-propria",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Wangtielong",
+    "repo": "cad-to-3d",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "GodFaizT",
+    "repo": "makerworld-to-any",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "clipy-recorder",
+    "repo": "clipy",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "caozhiyuan",
+    "repo": "copilot-api",
+    "first_seen": "2026-11-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "NB-Corp",
+    "repo": "gpt-with-taste",
+    "first_seen": "2026-11-30",
     "source": "search:topic:claude-code"
   }
 ]
