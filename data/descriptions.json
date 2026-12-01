@@ -323,6 +323,7 @@
   "michael-denyer/pstack-claude": "PotetoのpstackやCursorの機能を各種AIエージェント向けに移植・最適化したワークフロー集。",
   "microsoft/SkillOpt": "軌跡駆動の編集と検証を通じて固定LLMエージェント用の再利用可能な自然言語スキルを最適化・生成するツール。",
   "microsoft/TokenEconomizer": "コーディングエージェントの運用コストを経験駆動型のブラックボックス制御で管理・削減するツール。",
+  "microsoft/apm": "Microsoftが提供するエージェント向けパッケージの検索やインストール、依存関係を管理するツール",
   "microsoft/flint-chart": "Flintは、AIエージェントが人間が編集可能な仕様からチャートを生成するための可視化言語。",
   "microsoft/msagljs": "MicrosoftのMSAGLをJavaScript向けに移植したグラフ構造の自動レイアウトエンジン",
   "microsoft/skill-recorder": "画面作業を録画しGitHub Copilot CLIで手順化、Copilot Studio等のスキルを作成するアプリ",
