@@ -14568,12 +14568,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "wagner-niklas",
-    "repo": "Alfred",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "oneal2000",
     "repo": "SR-Agents",
     "first_seen": "2026-07-28",
@@ -31632,12 +31626,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "VKirill",
-    "repo": "multi-postgres-mcp-server",
-    "first_seen": "2026-07-31",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "soheilfallah",
     "repo": "jobxhunter",
     "first_seen": "2026-07-31",
@@ -36478,12 +36466,6 @@
     "repo": "rome",
     "first_seen": "2026-08-28",
     "source": "search:topic:claude-code"
-  },
-  {
-    "owner": "blogminhquy",
-    "repo": "javis-os",
-    "first_seen": "2026-08-29",
-    "source": "search:topic:mcp-server"
   },
   {
     "owner": "devkitshq",
@@ -50055,6 +50037,234 @@
     "owner": "NB-Corp",
     "repo": "gpt-with-taste",
     "first_seen": "2026-11-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "spree",
+    "repo": "spree",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "atilaahmettaner",
+    "repo": "tradingmcp",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "StashDock",
+    "repo": "StashDock",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "FuRongJun-1999",
+    "repo": "dsh-memory",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "pdovhomilja",
+    "repo": "nextcrm-app",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Map1en",
+    "repo": "VRCX-0",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "yuan278501381",
+    "repo": "Tools3000",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "openclaw-easy",
+    "repo": "ViralMint",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "alucryd",
+    "repo": "oxyromon",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "sherwinvishesh",
+    "repo": "clara",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "agentgeex",
+    "repo": "agentgeex_core",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "andrewngcanton-gif",
+    "repo": "MCP-SuperAssistant-G",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "meka-im",
+    "repo": "google-trends-for-agent",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "posts-design",
+    "repo": "mcp",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "shkyyy18",
+    "repo": "mi_fitness_data_bridge",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "garrytan",
+    "repo": "gstack",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Claude-Guardian",
+    "repo": "Claude-Guardian",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "OpenClaudia",
+    "repo": "openclaudia-skills",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Epistates",
+    "repo": "treemd",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "mocasus",
+    "repo": "unprompted",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Johnson-Durui",
+    "repo": "ApexCluster",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "eust-w",
+    "repo": "open-robotics-plugin",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Aaryan1524",
+    "repo": "Visualize",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "shiz81463",
+    "repo": "vertical-drama-director-skills",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "liangxiao777",
+    "repo": "TeachMeCoding",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "godwit-email",
+    "repo": "godwit",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "jpoindexter",
+    "repo": "typography-skills",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "mcpelevator",
+    "repo": "mcpelevator",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "CC19990113",
+    "repo": "dsh-plugin-agentflow",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Krocean",
+    "repo": "PPHTML-BD",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "op7418",
+    "repo": "guizang-audio-drama-skill",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "AdrianSilvadoNascimento",
+    "repo": "guider",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Dr-Jun",
+    "repo": "awesome-showreels",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "hackerlolord",
+    "repo": "roblox-shorts-skill-suite",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Zune2004",
+    "repo": "diagramsmith",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "yuzhang-zhong",
+    "repo": "roblox-style-video",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "atuinsh",
+    "repo": "atuin",
+    "first_seen": "2026-12-01",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "ardia-browser",
+    "repo": "ardia",
+    "first_seen": "2026-12-01",
     "source": "search:topic:claude-code"
   }
 ]
