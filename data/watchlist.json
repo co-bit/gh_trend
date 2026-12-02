@@ -19356,12 +19356,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "pluto2060",
-    "repo": "CTX",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "singularityjason",
     "repo": "lightning-memory",
     "first_seen": "2026-07-28",
@@ -19490,12 +19484,6 @@
   {
     "owner": "kensave",
     "repo": "roberto-mcp",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "Poyraxx",
-    "repo": "ForgePilot",
     "first_seen": "2026-07-28",
     "source": "search:topic:llm-tools"
   },
@@ -22694,12 +22682,6 @@
   {
     "owner": "felixleezd",
     "repo": "cold-message-writer",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-skill"
-  },
-  {
-    "owner": "huasanai",
-    "repo": "vps-vpn-setup",
     "first_seen": "2026-07-28",
     "source": "search:topic:claude-skill"
   },
@@ -30188,12 +30170,6 @@
   {
     "owner": "hashgraph-online",
     "repo": "hol-guard",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-code"
-  },
-  {
-    "owner": "YurunChen",
-    "repo": "repo-docs-skills",
     "first_seen": "2026-07-28",
     "source": "search:topic:claude-code"
   },
@@ -50265,6 +50241,216 @@
     "owner": "ardia-browser",
     "repo": "ardia",
     "first_seen": "2026-12-01",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "blogminhquy",
+    "repo": "javis-os",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Horace-Maxwell",
+    "repo": "horosa-skill",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "mozarkai",
+    "repo": "optics-framework",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "RooAGI",
+    "repo": "Membrick",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Last-emo-boy",
+    "repo": "rikune",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "zaro",
+    "repo": "pdf-metadata-editor",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "EnesKeremAYDIN",
+    "repo": "SeniorMode",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "corvo-technology",
+    "repo": "corvo-nfse",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "netease-youdao",
+    "repo": "LobsterAI",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "aloth",
+    "repo": "awesome-ai-agents",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ArsenOria",
+    "repo": "tau-linkedin-job-research-mcp",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ftyguybiuiunhiuhniuu",
+    "repo": "fase",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "voyager-so",
+    "repo": "vork",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "devcelio",
+    "repo": "resume-template",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "dacnay816y62-hub",
+    "repo": "cinema-dna-21x9x3",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "trycarlos",
+    "repo": "carlos",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "JamesDimachkie",
+    "repo": "make-the-film",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "smnandre",
+    "repo": "symfony-ux-skills",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "wednesday-solutions",
+    "repo": "alfred",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "ianhequn",
+    "repo": "agent-home-robot-hub",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "vladduucckk",
+    "repo": "shadow-agent",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Abdelhayali",
+    "repo": "CircuitPilot",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "muammar-yacoob",
+    "repo": "GMail-Manager-MCP",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "felixkarevo",
+    "repo": "kdenlive-mcp",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "SuresoftTechnologies",
+    "repo": "statica-plugin",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "tronmanx",
+    "repo": "gpt-ui-assets",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "1fc0nfig",
+    "repo": "ste-writing",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "cpamp-hq",
+    "repo": "cpamp",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "aattaran",
+    "repo": "deepclaude",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "fengyiqicoder",
+    "repo": "awesome-fable-5.2",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "wmpeng",
+    "repo": "codingplan",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "bytedoger",
+    "repo": "awesome-OpenPrice",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "K9i-0",
+    "repo": "sozoro",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "PrismorSec",
+    "repo": "prismor",
+    "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "w01fb0ss",
+    "repo": "PiBot",
+    "first_seen": "2026-12-02",
     "source": "search:topic:claude-code"
   }
 ]
