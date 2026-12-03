@@ -1,4 +1,5 @@
 {
+  "0xK3vin/MegaMemory": "コーディングエージェント向け持続的ナレッジグラフと、セマンティック検索機能を備えたMCPサーバー。",
   "0xmariowu/AgentLint": "Claude Code、Codex、Cursorなどのエージェントハーネスで動作するリンターツール。",
   "1ay1/agentty": "任意のモデルに対応し、単一の静的バイナリで高速起動するターミナル用AIペアプログラミングツール。",
   "23blocks-OS/ai-maestro": "Claude CodeやCodex等のAIエージェントを一元管理し、拡張機能やエージェント間通信を提供するツール。",
@@ -82,6 +83,7 @@
   "Nanako0129/sepia": "StoryScopeに基づく、Claude Code等のAI文章からAIらしさを除去し物語修復や校正を行う文章スキル。",
   "NanoNets/Graft": "Claude CodeやCursor等のコーディングエージェントにコードベース特有の文脈理解を付与するツール。",
   "Natively-AI-assistant/natively-cluely-ai-assistant": "Nativelyはローカルで動作しリアルタイム文字起こしやlocal RAGを備えるオープンソースのAI会議アシスタント。",
+  "Nimbleway/webrouter": "WebRouterは、AIエージェントをWeb環境に接続するためのオープンソース標準規格。",
   "NousResearch/hermes-agent": "ユーザーとともに成長するAIエージェント",
   "Obedience-Corp/festival": "意図の整理と作業反復により、トークンを節約してAIから成果を得るVibe Engineering Framework",
   "Ontos-AI/knowhere": "AI AgentsやRAGで利用可能な構造化チャンクの抽出、解析、出力を行うKnowhere",
