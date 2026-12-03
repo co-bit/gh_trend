@@ -8256,12 +8256,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "w1ckedxt",
-    "repo": "cynical-sally",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "xiaolaa2",
     "repo": "ableton-copilot-mcp",
     "first_seen": "2026-07-28",
@@ -11894,12 +11888,6 @@
   {
     "owner": "alibaba",
     "repo": "webmcp-nexus",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "FerroxLabs",
-    "repo": "tvcontrol",
     "first_seen": "2026-07-28",
     "source": "search:topic:model-context-protocol"
   },
@@ -20486,12 +20474,6 @@
   {
     "owner": "sachinshelke",
     "repo": "ToolsConnector",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "cuemap-dev",
-    "repo": "cuemap",
     "first_seen": "2026-07-28",
     "source": "search:topic:llm-tools"
   },
@@ -31178,12 +31160,6 @@
   {
     "owner": "redwoodmeridian",
     "repo": "ep-legal-mcps",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "cavi-ai",
-    "repo": "companion-for-claude",
     "first_seen": "2026-07-28",
     "source": "search:topic:llm-tools"
   },
@@ -43512,12 +43488,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "Aryan-Pardeshi",
-    "repo": "CiteProof-AI",
-    "first_seen": "2026-10-20",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "PGHQdev",
     "repo": "OpenScreenShot",
     "first_seen": "2026-10-20",
@@ -43880,12 +43850,6 @@
   {
     "owner": "AIPMAndy",
     "repo": "dna-memory",
-    "first_seen": "2026-10-22",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "Aryan-Pardeshi",
-    "repo": "CiteProof-AI-MCP",
     "first_seen": "2026-10-22",
     "source": "search:topic:model-context-protocol"
   },
@@ -50451,6 +50415,162 @@
     "owner": "w01fb0ss",
     "repo": "PiBot",
     "first_seen": "2026-12-02",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Ryze-AI-Adgent",
+    "repo": "open-seo-mcp-claude-skills",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Ryze-AI-Adgent",
+    "repo": "marketing-engineering-skills",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "goodnight000",
+    "repo": "api-anything",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "xintu1314",
+    "repo": "screenbench",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "lifan-builds",
+    "repo": "poe2brain",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "zcaceres",
+    "repo": "gtasks-mcp",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "openfate-ai",
+    "repo": "openfate-mcp",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "koltyj",
+    "repo": "logic-pro-mcp",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "arferferferfer",
+    "repo": "asfaf",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "c2g-dev",
+    "repo": "city2graph",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "aibox22",
+    "repo": "readmeX",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "microsoft",
+    "repo": "Resource2Skill",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "WenyuChiou",
+    "repo": "academic-writing-skills",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "cth9191",
+    "repo": "blender-to-web",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "oil-oil",
+    "repo": "oil-slide",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "microsoft",
+    "repo": "SkillLens",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Monsterwerewolftail",
+    "repo": "repdix-rpocket-team",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "AiOpcZero",
+    "repo": "api-model-spy",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "aaldrich29",
+    "repo": "gridfinity-workshop",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "O0000-code",
+    "repo": "meta-analysis-skill",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "dr-jun",
+    "repo": "awesome-showreels",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "ZALPRO",
+    "repo": "toonflow",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "hosseinhabibi2004",
+    "repo": "frontend-docs",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "chrismccoy",
+    "repo": "forge",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "duriantaco",
+    "repo": "skylos",
+    "first_seen": "2026-12-03",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Continuum-AI-Corp",
+    "repo": "OrcaPromptVault",
+    "first_seen": "2026-12-03",
     "source": "search:topic:claude-code"
   }
 ]
