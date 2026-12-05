@@ -1860,12 +1860,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "delexw",
-    "repo": "claude-code-trace",
-    "first_seen": "2026-07-27",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "ptnghia-j",
     "repo": "ChordMiniApp",
     "first_seen": "2026-07-27",
@@ -6842,12 +6836,6 @@
   {
     "owner": "rcontesti",
     "repo": "IB_MCP",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:mcp-server"
-  },
-  {
-    "owner": "roomi-fields",
-    "repo": "notebooklm-mcp",
     "first_seen": "2026-07-28",
     "source": "search:topic:mcp-server"
   },
@@ -17426,12 +17414,6 @@
   {
     "owner": "anthroos",
     "repo": "openexp",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "remacheybn408-boop",
-    "repo": "ProseForge",
     "first_seen": "2026-07-28",
     "source": "search:topic:llm-tools"
   },
@@ -34746,12 +34728,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "trendsmcp-ai",
-    "repo": "trends-agent-claude",
-    "first_seen": "2026-08-19",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "Hhhkarimi",
     "repo": "repo2skill",
     "first_seen": "2026-08-19",
@@ -39140,12 +39116,6 @@
   {
     "owner": "JustVugg",
     "repo": "anybridge",
-    "first_seen": "2026-09-18",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "trendsmcp-ai",
-    "repo": "google-trends-mcp",
     "first_seen": "2026-09-18",
     "source": "search:topic:llm-tools"
   },
@@ -48690,12 +48660,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "roomi-fields",
-    "repo": "gemini-notebook-mcp",
-    "first_seen": "2026-11-21",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "scumble-app",
     "repo": "scumble",
     "first_seen": "2026-11-21",
@@ -50571,6 +50535,198 @@
     "owner": "Continuum-AI-Corp",
     "repo": "OrcaPromptVault",
     "first_seen": "2026-12-03",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "ArnasDon",
+    "repo": "wacrm",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "tokensave-dev",
+    "repo": "tokensave-cli",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "floci-io",
+    "repo": "floci-ui",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "okimesem1983",
+    "repo": "blender-ai-mcp-addon",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "wuxiran",
+    "repo": "cc-pane",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "jangtrinh",
+    "repo": "design-os-studio",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "langmail",
+    "repo": "caldav-mcp",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Hikhakk",
+    "repo": "genmedia-mcp",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "cunninghamcard-bit",
+    "repo": "gemini-workspace",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "SivaSaiKrishnaSuryadevara",
+    "repo": "docker-mcp-guardian",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "HeyPCB",
+    "repo": "heypcb-mcp",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "EL4CTEO",
+    "repo": "rust-blender-mcp",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "microsoft",
+    "repo": "Hybrid-Computer-Use",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "sdtgrthndndnndnfjfetjst",
+    "repo": "dfhy",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "openartifactsai",
+    "repo": "open-artifacts",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "luchasarie",
+    "repo": "bro-skill",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "BaratiLab",
+    "repo": "mechanical-engineering-skills",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "allswebtech",
+    "repo": "hoprig",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "MitchStares",
+    "repo": "drawio-design",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "dennydkt",
+    "repo": "xbskill",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "LofiSu",
+    "repo": "OfferHunter",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "OPCchuhai",
+    "repo": "awesome-opc-chuhai",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Poyraxx",
+    "repo": "ForgePilot",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "cedarsaam",
+    "repo": "agent-search",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "jmmana",
+    "repo": "WarToolsAI",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "matheusmongarde",
+    "repo": "scroll-video",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "ai9app",
+    "repo": "ai9app-media-agent-skill",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "jimmy-Smile-ltl",
+    "repo": "eg_ruishu",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "isatimur",
+    "repo": "de-slop",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "peterhadorn",
+    "repo": "swiss-design-skill",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "kb019",
+    "repo": "mywords",
+    "first_seen": "2026-12-05",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "flyhero",
+    "repo": "antumi",
+    "first_seen": "2026-12-05",
     "source": "search:topic:claude-code"
   }
 ]
