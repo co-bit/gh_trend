@@ -10368,12 +10368,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "Casys-AI",
-    "repo": "mcp-erpnext",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "rtuin",
     "repo": "mcp-mermaid-validator",
     "first_seen": "2026-07-28",
@@ -41112,12 +41106,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "superWorldSavior",
-    "repo": "mcp-erpnext",
-    "first_seen": "2026-10-06",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "VoltAgent",
     "repo": "official-mcp-servers",
     "first_seen": "2026-10-06",
@@ -50727,6 +50715,108 @@
     "owner": "flyhero",
     "repo": "antumi",
     "first_seen": "2026-12-05",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Minglink",
+    "repo": "dsh-infinite-gen-5",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "arwidcool",
+    "repo": "BetterSPICE",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "FtShare-Lab",
+    "repo": "FtShare-MCP",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ethanplusai",
+    "repo": "designtaste",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "robertziel",
+    "repo": "busyyaks",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Mason-Levyy",
+    "repo": "garmin-personal-mcp",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ailushfoeaorn",
+    "repo": "fgra",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "lili-luo",
+    "repo": "aicoding-cookbook",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "komako-workshop",
+    "repo": "stringers",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "relai-ai",
+    "repo": "agent-eval-loop",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Mingo07-dev",
+    "repo": "Clean_your_phone",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "hwfengcs",
+    "repo": "VeriGraph",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "henrykbrzoska",
+    "repo": "bebok",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "eduardo-de-bastiani",
+    "repo": "slideshow-skill",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "erickirmer17-lgtm",
+    "repo": "motion-director",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "ovis-sh",
+    "repo": "ovis",
+    "first_seen": "2026-12-06",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "awarexone",
+    "repo": "AXguard",
+    "first_seen": "2026-12-06",
     "source": "search:topic:claude-code"
   }
 ]
