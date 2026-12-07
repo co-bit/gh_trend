@@ -50818,5 +50818,137 @@
     "repo": "AXguard",
     "first_seen": "2026-12-06",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "osmates",
+    "repo": "osmates",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "maquina-app",
+    "repo": "rails-mcp-server",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Zafer-Liu",
+    "repo": "hivedock",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ry-ops",
+    "repo": "proxmox-mcp-server",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "quran",
+    "repo": "quran-mcp",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "bugu6601",
+    "repo": "phone-workbench",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "cosmosomo",
+    "repo": "WebAI2PC",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "lfjasljflsjk",
+    "repo": "unaofg",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "gnekt",
+    "repo": "My-Brain-Is-Full-Crew",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "posit-dev",
+    "repo": "great-docs",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "thePlannerIvan",
+    "repo": "planners-board",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "shiz81463",
+    "repo": "your-best-AIGC-end-to-end-Director",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "open201miles",
+    "repo": "skills",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Arasz",
+    "repo": "racmem",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ThreePalmTrees",
+    "repo": "Contrails",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Krocean",
+    "repo": "XLHTML-BD",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "bhesaniaaarish",
+    "repo": "glass-design-skills",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "MiessanEmmanuel",
+    "repo": "site-scroll-video",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "nishkarsh-shah",
+    "repo": "tutorbench",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "vaddisrinivas",
+    "repo": "framecraft",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Stupi9",
+    "repo": "blerobx",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "anymorph-ai",
+    "repo": "morph-code",
+    "first_seen": "2026-12-07",
+    "source": "search:topic:claude-code"
   }
 ]
