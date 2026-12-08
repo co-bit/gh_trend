@@ -25446,12 +25446,6 @@
     "source": "search:topic:claude-skill"
   },
   {
-    "owner": "ghostswap1",
-    "repo": "ghostswap-agents",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-skill"
-  },
-  {
     "owner": "sakimyto",
     "repo": "roast-my-code",
     "first_seen": "2026-07-28",
@@ -42300,12 +42294,6 @@
     "source": "search:topic:claude-code"
   },
   {
-    "owner": "Folkbench",
-    "repo": "folkbench",
-    "first_seen": "2026-10-13",
-    "source": "search:topic:claude-code"
-  },
-  {
     "owner": "level09",
     "repo": "enferno",
     "first_seen": "2026-10-13",
@@ -44222,12 +44210,6 @@
   {
     "owner": "stkoecn",
     "repo": "im-mcp",
-    "first_seen": "2026-10-25",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "daviddme",
-    "repo": "tradingview-indicator-search-mcp-server",
     "first_seen": "2026-10-25",
     "source": "search:topic:model-context-protocol"
   },
@@ -50544,12 +50526,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "okimesem1983",
-    "repo": "blender-ai-mcp-addon",
-    "first_seen": "2026-12-05",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "wuxiran",
     "repo": "cc-pane",
     "first_seen": "2026-12-05",
@@ -50949,6 +50925,186 @@
     "owner": "anymorph-ai",
     "repo": "morph-code",
     "first_seen": "2026-12-07",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "andrew-babo",
+    "repo": "muse4ai",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "liebridunin1973",
+    "repo": "meshmuse",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Gyoonus",
+    "repo": "deoptfuscator",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "3dneweraai",
+    "repo": "3d-new-era-ai",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "JaySpiffy",
+    "repo": "GameAssetStudio",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "mifsopo1",
+    "repo": "MifBlender",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ALittlePandaMan",
+    "repo": "mijia-desktop",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ZiChenWang114514",
+    "repo": "chemdraw-skill",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "DicSeek",
+    "repo": "gemlatch",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "idngiergniigre",
+    "repo": "fasf",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "mdpsec",
+    "repo": "bug-bounty-hunting-prompts",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "DrCintas",
+    "repo": "quantum-safe",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "wish-motion",
+    "repo": "skills",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "boracomet",
+    "repo": "go-anything",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "AustinZ21",
+    "repo": "cinematic-skills",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "GoogleCloudPlatform",
+    "repo": "knowledge-compiler",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "keli-wen",
+    "repo": "cospan",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "aicodedecode",
+    "repo": "awesome-muse-skills",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "ptonlix",
+    "repo": "OneSelf",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "turboderp-org",
+    "repo": "exllamav3",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Doctorgth",
+    "repo": "FS-XML",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "tallclub",
+    "repo": "matimo",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "jimmer-code",
+    "repo": "jq-docs-mcp",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "KubaZ2",
+    "repo": "agentic-filesystem-mcp",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "shihaanhussain",
+    "repo": "odysseus",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "mandarrari-del",
+    "repo": "funnel-sales",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "jasonc00person",
+    "repo": "claude-auto-poster",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Masriyan",
+    "repo": "Claude-Code-CyberSecurity-Skill",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "agentvivekkumar",
+    "repo": "dontbemichael",
+    "first_seen": "2026-12-08",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "DuskBotAI",
+    "repo": "duskbot",
+    "first_seen": "2026-12-08",
     "source": "search:topic:claude-code"
   }
 ]
