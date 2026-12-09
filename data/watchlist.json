@@ -5568,12 +5568,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "metorial",
-    "repo": "metorial-platform",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "kooshi",
     "repo": "SharpToolsMCP",
     "first_seen": "2026-07-28",
@@ -12110,12 +12104,6 @@
   {
     "owner": "KBThree13",
     "repo": "mcp_espn_ff",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "UPinar",
-    "repo": "contrastapi",
     "first_seen": "2026-07-28",
     "source": "search:topic:model-context-protocol"
   },
@@ -39918,12 +39906,6 @@
     "source": "search:topic:claude-code"
   },
   {
-    "owner": "OyadotAI",
-    "repo": "oya-browser",
-    "first_seen": "2026-09-25",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "beenuar",
     "repo": "AiSOC",
     "first_seen": "2026-09-25",
@@ -43872,12 +43854,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "Quincunx33",
-    "repo": "LowRAM-AI-Compiler",
-    "first_seen": "2026-10-22",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "8itlab",
     "repo": "genshin-miliastra-mcp",
     "first_seen": "2026-10-22",
@@ -46960,12 +46936,6 @@
     "repo": "kaeru",
     "first_seen": "2026-11-10",
     "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "Dodaios",
-    "repo": "ste80-humanizer",
-    "first_seen": "2026-11-10",
-    "source": "search:topic:agent-skills"
   },
   {
     "owner": "nishant-Tiwari24",
@@ -51105,6 +51075,264 @@
     "owner": "DuskBotAI",
     "repo": "duskbot",
     "first_seen": "2026-12-08",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "googleanalytics",
+    "repo": "google-analytics-mcp",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "HG-ha",
+    "repo": "MTools",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "openbnb-org",
+    "repo": "mcp-server-airbnb",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "chengqing198-lang",
+    "repo": "paper-ai-detector",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "b-editor",
+    "repo": "beutl",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "debpalash",
+    "repo": "OpenGTM",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ichikuruma22-star",
+    "repo": "agent-hub",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "flymuxdotdev",
+    "repo": "suno2api-go",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "smartworldarafath",
+    "repo": "REA_Skill",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "sfthtdy",
+    "repo": "sh8sh",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "BBuf",
+    "repo": "AI-Infra-Auto-Driven-SKILLS",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "brianlee0113",
+    "repo": "hire-your-mck",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "blixvip",
+    "repo": "html-anime",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "givemotion",
+    "repo": "givemotion",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "lbc9168",
+    "repo": "antigravity-codex-worker",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "The-Web-Scraping-Insider",
+    "repo": "awesome-web-scraping-skills",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "tadshino",
+    "repo": "free-model-rotation-skill-for-ai-agents",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "shackledukeswell",
+    "repo": "Copy.ai-Pro-Desktop-Windows-Guide-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "RecordBrakemanThrive",
+    "repo": "Gpt4all-Desktop-Full-Guide-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "SparrowWorkshop",
+    "repo": "Writesonic-Pro-Tool-Guide-Full-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Limestoneingorge",
+    "repo": "Midori-MDX-Full-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Facenacanopy",
+    "repo": "Suno-AI-Pro-Music-Desktop-Full-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Shadowsoditch",
+    "repo": "Runway-Pro-Gen-3-Desktop-Full-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Pennantiehollow",
+    "repo": "Jasper-AI-Pro-Desktop-Setup-Full",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "BeachDeckhandHollow",
+    "repo": "LM-Studio-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "SeparateCleric",
+    "repo": "Elevenlabs-Pro-Tool-Windows-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "NadirLarkEstate",
+    "repo": "Ollama-Desktop-Manager-Setup-Windows",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Gridfebandage",
+    "repo": "Notegpt-Tool-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "MetalFogString",
+    "repo": "Leonardo-AI-Pro-Desktop-Full-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Upgradekivolt",
+    "repo": "SharpAI-Image-Video-Enhancer-Windows-Full-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "TremorOctopusSwell",
+    "repo": "Comfyui-Desktop-Full-Windows-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "MeshWalkerCompute",
+    "repo": "Notion-AI-Guide-Setup",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "bolvein-firex",
+    "repo": "scraping-skills",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Reider85",
+    "repo": "OryaAgent",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Pivxel",
+    "repo": "Pivxel",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "themightywolfie",
+    "repo": "claude-recap",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "jackwener",
+    "repo": "OpenCLI",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jackwener",
+    "repo": "twitter-cli",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jackwener",
+    "repo": "xiaohongshu-cli",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jackwener",
+    "repo": "bilibili-cli",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jackwener",
+    "repo": "boss-cli",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "mainplane-ai",
+    "repo": "mainplane",
+    "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "phasehq",
+    "repo": "phase",
+    "first_seen": "2026-12-09",
     "source": "search:topic:claude-code"
   }
 ]
