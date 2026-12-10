@@ -48816,12 +48816,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "JimLiu",
-    "repo": "open-artifact",
-    "first_seen": "2026-11-22",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "gokayfem",
     "repo": "reference-to-game",
     "first_seen": "2026-11-22",
@@ -50556,12 +50550,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "openartifactsai",
-    "repo": "open-artifacts",
-    "first_seen": "2026-12-05",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "luchasarie",
     "repo": "bro-skill",
     "first_seen": "2026-12-05",
@@ -51333,6 +51321,216 @@
     "owner": "phasehq",
     "repo": "phase",
     "first_seen": "2026-12-09",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "uizze",
+    "repo": "uizze",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "userisaziz",
+    "repo": "google-maps-leads-scraper",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Fanglei-Liu",
+    "repo": "paper-preflight",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "novaspivack",
+    "repo": "eos",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "AndyShaman",
+    "repo": "add_to_NotebookLM",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "heuv-technologies",
+    "repo": "graviola",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "AIFansX",
+    "repo": "Antigravity-Chrome",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "QuarkLocksmithDetect",
+    "repo": "AI-Engineering-Lab",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "raingracklegive",
+    "repo": "AI-Engineering-Workshop",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "tensorpass",
+    "repo": "aiconnect",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "441777523",
+    "repo": "gemini-local-master-hub",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "alsnfoiaiofn",
+    "repo": "niaom",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Tim-Maes",
+    "repo": "Facet",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "codemod",
+    "repo": "codemod",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Misakago",
+    "repo": "langcore-live2d-studio",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "billpwchan",
+    "repo": "futu_algo",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "seropaski",
+    "repo": "lets-build",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Butter-Creatives",
+    "repo": "wrap-anything",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "ALLENLION35",
+    "repo": "geo-first-principles",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "LY2260879",
+    "repo": "scientific-illustrator-agent",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Melvynx",
+    "repo": "video-agent-skills",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "memoket",
+    "repo": "memoket-kite",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "thatrebeccarae",
+    "repo": "claude-marketing",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "michaelheina",
+    "repo": "threejs-cinematic-skill-for-agents",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "GF007",
+    "repo": "game-rebuild-kit",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "ry-ops",
+    "repo": "fortigate-mcp-server",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "soyenriquerocha",
+    "repo": "all-deploy",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "soyenriquerocha",
+    "repo": "abogado-del-diablo",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "subbieworld",
+    "repo": "launch-film-skill",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "muhammad-hassan-ahmad",
+    "repo": "scriptreel",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "muhammad-hassan-ahmad",
+    "repo": "safereach-linkedin",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "kasiablaszczyk114-afk",
+    "repo": "earworm",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "gfargo",
+    "repo": "pixelkiln",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Universaljojo",
+    "repo": "html-to-mp4",
+    "first_seen": "2026-12-10",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "bladejava",
+    "repo": "blade",
+    "first_seen": "2026-12-10",
     "source": "search:topic:claude-code"
   }
 ]
