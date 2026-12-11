@@ -79,6 +79,7 @@
   "MCPJam/inspector": "MCPサーバー、MCPアプリ、ChatGPTアプリのチャットや検証、デバッグを行うテスト・評価プラットフォーム。",
   "MadsLorentzen/ai-job-search": "Claude Code上で動く求職活動自動化フレームワーク(応募書類・面接準備)",
   "MinishLab/semble": "AIエージェント向けにgrepやreadよりトークン消費量を削減してコード検索を行うツール。",
+  "Misakago/langcore-live2d-studio": "LangCore用のARKit 52ローカル顔追跡や多言語UI、Agent Skillを備えたWebGL2 Live2Dスタジオ。",
   "MohtashamMurshid/getdesign": "任意のURLからデザインシステムを生成し、WebやAPI、Claude Code等の各種環境で展開するツール",
   "MoizIbnYousaf/ai-agent-skills": "AIコーディングエージェント向けに単一コマンドで12以上のランタイムへスキルを導入・管理するパッケージマネージャー",
   "Muvon/octomind": "任意モデルやMCPに対応し、ターミナルやCIで実行可能な単一バイナリのオープンソースAIコーディングエージェント。",
