@@ -20406,12 +20406,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "fredrikolis",
-    "repo": "annotated-tree",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "KyaniteLabs",
     "repo": "Epoch",
     "first_seen": "2026-07-28",
@@ -35508,12 +35502,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "ArihantDeva",
-    "repo": "heimdall",
-    "first_seen": "2026-08-23",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "plausibleventures",
     "repo": "lattice",
     "first_seen": "2026-08-23",
@@ -39752,12 +39740,6 @@
   {
     "owner": "loopx-project",
     "repo": "loopx",
-    "first_seen": "2026-09-23",
-    "source": "search:topic:claude-code"
-  },
-  {
-    "owner": "Lifecycle-Innovations-Limited",
-    "repo": "claude-ops",
     "first_seen": "2026-09-23",
     "source": "search:topic:claude-code"
   },
@@ -49110,12 +49092,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "Olis-Robotics",
-    "repo": "annotated-tree",
-    "first_seen": "2026-11-25",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "huuunleashed",
     "repo": "athenaeum-mcp",
     "first_seen": "2026-11-25",
@@ -51531,6 +51507,192 @@
     "owner": "bladejava",
     "repo": "blade",
     "first_seen": "2026-12-10",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "repowise-dev",
+    "repo": "repowise",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "3441293738",
+    "repo": "creatorhub",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "monoscope-tech",
+    "repo": "monoscope",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "crow-hq",
+    "repo": "llm-wiki-v2",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ferdousbhai",
+    "repo": "investor-agent",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "mirli-ai",
+    "repo": "soundbox",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ibm-opensource",
+    "repo": "AssetOpsBench",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ffxfnet",
+    "repo": "mcp",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "groovesheet",
+    "repo": "groovesheet-plugins",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "nirholas",
+    "repo": "pump-fun-sdk",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "PyModel",
+    "repo": "antigravity-mcp",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "nirholas",
+    "repo": "crypto-vision",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "mirabase",
+    "repo": "mirabase",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "mcncarl",
+    "repo": "yichen-skills",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "SyphoDev-yt",
+    "repo": "roblox-ai-skills",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Jaksenc",
+    "repo": "icon-design",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "VintLin",
+    "repo": "skill-flow",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "AirsupHQ",
+    "repo": "factory-skill",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "kaomei",
+    "repo": "explainer-video",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "flaviomartil",
+    "repo": "herdr-jev",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "nirholas",
+    "repo": "agenti",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "AxiaToAI",
+    "repo": "AiPC",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "nirholas",
+    "repo": "Binance-MCP",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "nirholas",
+    "repo": "bnbchain-mcp",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "OpenPredicate",
+    "repo": "open-predicate",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "spacingmind",
+    "repo": "smind",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ronnikc",
+    "repo": "agent-os-protocol",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Jackon-Li",
+    "repo": "CyberSecurity-Skills",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "nahidrajbd",
+    "repo": "gmb-skill",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "navarasu",
+    "repo": "onedark.nvim",
+    "first_seen": "2026-12-11",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "NVlabs",
+    "repo": "nanolize",
+    "first_seen": "2026-12-11",
     "source": "search:topic:claude-code"
   }
 ]
