@@ -51694,5 +51694,143 @@
     "repo": "nanolize",
     "first_seen": "2026-12-11",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "droidrun",
+    "repo": "mobilerun",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "massCodeIO",
+    "repo": "massCode",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "escape9th",
+    "repo": "x-post-reader",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "atharvamhaske",
+    "repo": "gofunc",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Canonry",
+    "repo": "canonry",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "InviscidAI",
+    "repo": "OpenReynolds",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "yungSNAT",
+    "repo": "reformed-agent",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Eruditi",
+    "repo": "CE-MCP-Plugin",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ArtJack",
+    "repo": "verdict",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "clipy-recorder",
+    "repo": "clipy-mcp",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "ArtJack",
+    "repo": "lab-control-mcp",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "watchingyourback1",
+    "repo": "ai-video-pricing-index",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Dodaios",
+    "repo": "ste80-humanizer",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "skillshield-hq",
+    "repo": "skillshield",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Jonnyhlkw",
+    "repo": "muse-xkit",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "FreekHeijting",
+    "repo": "Frappe_Claude_Skill_Package",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Justin-sky",
+    "repo": "experience-engine-skill",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "allenjoseph05",
+    "repo": "pithio",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Blackburn-Labs",
+    "repo": "wiremark",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "marcotmguerra",
+    "repo": "seo-br-skill",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "LaXnZ",
+    "repo": "agents-wrapped",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "erkamyaman",
+    "repo": "sleepytoken",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "KettuAI",
+    "repo": "Kettu",
+    "first_seen": "2026-12-12",
+    "source": "search:topic:claude-code"
   }
 ]
