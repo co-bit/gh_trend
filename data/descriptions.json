@@ -239,6 +239,8 @@
   "elementalsouls/Claude-BugHunter": "バグハンティングやレッドチーム業務向けに、脆弱性パターンや攻撃手法を収録したClaude Code用スキル集",
   "ericrisco/rsc-harness": "Claude CodeやCodex等のAIエージェントに記憶やDB操作機能を提供し安全な開発を支援するメタハーネス。",
   "erkamyaman/rust-anything": "TypeScriptやPythonなど他言語アプリを、元の動作を検証しつつ段階的にRustへ書き換えるツール。",
+  "erkamyaman/unslop-anything": "モバイルアプリやWebサイトのAI生成風のUI・UXを検出して修正するエージェントスキル",
+  "erkamyaman/unslopovich": "アプリやWebサイトにおけるAI生成風のUI・UXを検出して修正するエージェントスキル。",
   "ersinkoc/phonebox": "古いAndroid端末をWindowsやLinux、macOS用のシステム監視・操作用デスクパネル化するツール",
   "escoffier-labs/brigade": "デーモン不要のローカルファイルで、コーディングエージェント間の作業追跡や結果検証、記憶共有、ツール同期を行うツール。",
   "every-app/every-app": "every-appは、ビジネス運営に必要な各種アプリケーションを集約して提供するプラットフォーム。",
