@@ -26778,12 +26778,6 @@
     "source": "search:topic:claude-skill"
   },
   {
-    "owner": "Vo1ganin",
-    "repo": "crypto-claude-skills",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-skill"
-  },
-  {
     "owner": "NanookAI",
     "repo": "countries-api",
     "first_seen": "2026-07-28",
@@ -43002,12 +42996,6 @@
     "source": "search:topic:claude-code"
   },
   {
-    "owner": "openfilm",
-    "repo": "openfilm",
-    "first_seen": "2026-10-17",
-    "source": "search:topic:claude-code"
-  },
-  {
     "owner": "Leonxlnx",
     "repo": "earshot",
     "first_seen": "2026-10-17",
@@ -51832,5 +51820,119 @@
     "repo": "Kettu",
     "first_seen": "2026-12-12",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "itechmeat",
+    "repo": "open-second-brain",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ConnectChats",
+    "repo": "ConnectChats",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "SrivarsanK",
+    "repo": "Glide",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "slingdata-io",
+    "repo": "sling-cli",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "swarmcns",
+    "repo": "swarmcns",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "slavabars",
+    "repo": "decision-cascade",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Qualtir",
+    "repo": "RecordMeetingMCP",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "WiseYaroslav28",
+    "repo": "antigravity-features-v2",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "zinin",
+    "repo": "sketchup-mcp2",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "VoltAgent",
+    "repo": "claude-code-skills",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "openartifactsai",
+    "repo": "open-artifacts",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "sno-ai",
+    "repo": "agent-skills",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "psychobarge",
+    "repo": "pi-memory-forge",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "furkancingoz",
+    "repo": "app-store-review-skill",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "luvio-arlan",
+    "repo": "hometown-arc-film",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "ashmitmittal",
+    "repo": "photo-atlas-skill",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "smartworldarafath",
+    "repo": "Reverse-Engineer-WiFi-Router",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "marcusnelson",
+    "repo": "write-like-me-claude-skill",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Terryc21",
+    "repo": "crew-chief",
+    "first_seen": "2026-12-13",
+    "source": "search:topic:claude-skill"
   }
 ]
