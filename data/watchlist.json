@@ -51934,5 +51934,131 @@
     "repo": "crew-chief",
     "first_seen": "2026-12-13",
     "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "KaijuEngine",
+    "repo": "kaiju",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "lumtekvn",
+    "repo": "lumreels",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "doorlessai",
+    "repo": "explainer-video",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "xsser",
+    "repo": "agx",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "glincker",
+    "repo": "awesome-selfhosted-ai",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "membaseai",
+    "repo": "membase",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "HyunSeob",
+    "repo": "droidpod",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "MaxInGaussian",
+    "repo": "all-in-1-swarm",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "doorlessai",
+    "repo": "stickman-video-director",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "maobao-ai",
+    "repo": "banana3-25d-parallax",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "O2eg",
+    "repo": "prompt-and-agent-engineering",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "syahiidkamil",
+    "repo": "AI-Agent-Software-Engineer-Atlas",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Intelfy-Co",
+    "repo": "virality-skills",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "PopostAI",
+    "repo": "popost",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "flowith-ai",
+    "repo": "awesome-gpt-6.3-astra",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "asimawdah",
+    "repo": "material-expressive-skill",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "carlocontaldi",
+    "repo": "buia",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "dumbdiagrams",
+    "repo": "dumb-diagrams",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "geisusu",
+    "repo": "muse-phone-control",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "caliber-labs",
+    "repo": "ai-setup",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "ThinkFlowLab",
+    "repo": "OpenDirector",
+    "first_seen": "2026-12-14",
+    "source": "search:topic:claude-code"
   }
 ]
