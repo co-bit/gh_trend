@@ -52060,5 +52060,173 @@
     "repo": "OpenDirector",
     "first_seen": "2026-12-14",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "alpkeskin",
+    "repo": "mosint",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "vriteio",
+    "repo": "andesine",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "webbrain-one",
+    "repo": "webbrain",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "clipy-recorder",
+    "repo": "codex-screen-recorder",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "StanislavV01",
+    "repo": "pdfctx",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "EXXETA",
+    "repo": "exxperts",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "matteoantoci",
+    "repo": "google-slides-mcp",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "calebl",
+    "repo": "ynab-mcp-server",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "marcopesani",
+    "repo": "mcp-server-serper",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "midasmatterhorn",
+    "repo": "artcraft-skills",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "heuv-technologies",
+    "repo": "graviola-skills",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "devlab-group",
+    "repo": "mcp-scanner",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Arienax",
+    "repo": "gxworks-agent",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "shefq",
+    "repo": "blendrelay-mcp",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "inkeep",
+    "repo": "openknowledge",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "aeonfun",
+    "repo": "diel-cloud",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "StarKnightt",
+    "repo": "world-taste",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "scavio-ai",
+    "repo": "skills",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "MaryCache",
+    "repo": "tsuzuri",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Sugra-Systems",
+    "repo": "sugra-api-mcp",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "LameGz",
+    "repo": "MemoPPT",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "guangjun5952",
+    "repo": "production-board",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "KnowifyLab",
+    "repo": "Understand-Anything",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "openfilm",
+    "repo": "openfilm",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "1276486",
+    "repo": "ZERO-X-Bypass-Jailbreak",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "0xkaka",
+    "repo": "homeport",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Nwflower",
+    "repo": "dsh-claude-style",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "papapitufo",
+    "repo": "atlas",
+    "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
   }
 ]
