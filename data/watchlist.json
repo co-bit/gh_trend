@@ -50856,12 +50856,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "liebridunin1973",
-    "repo": "meshmuse",
-    "first_seen": "2026-12-08",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "Gyoonus",
     "repo": "deoptfuscator",
     "first_seen": "2026-12-08",
@@ -52227,6 +52221,108 @@
     "owner": "papapitufo",
     "repo": "atlas",
     "first_seen": "2026-12-15",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jpzk",
+    "repo": "opensidian",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ShawTim",
+    "repo": "gemini-app2api",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ShaftHQ",
+    "repo": "shaft",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "EschatiaLabs",
+    "repo": "localdive",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "AstralScorpion",
+    "repo": "tekla-structures",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "bimproxy",
+    "repo": "bimproxy-mcp",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "NVIDIA-Omniverse",
+    "repo": "usd-brep",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "pqthangv",
+    "repo": "AutoInternshipClaude",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "lynote-ai",
+    "repo": "ai-tutor",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "dgtldept",
+    "repo": "claude-marketing",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "nagisanzenin",
+    "repo": "nonhuman",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "hosthobbit",
+    "repo": "whm-mcp-server",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "wearewarp",
+    "repo": "warp-agent-mcp",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ctxcompact",
+    "repo": "context-compact",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "sempwuhs",
+    "repo": "Claude-Odoo-Builder",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "gyf2026",
+    "repo": "zhao-yang-mao",
+    "first_seen": "2026-12-16",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "open-kitty",
+    "repo": "spec-kitty",
+    "first_seen": "2026-12-16",
     "source": "search:topic:claude-code"
   }
 ]
