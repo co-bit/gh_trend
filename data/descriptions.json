@@ -316,6 +316,7 @@
   "jub0t/concat": "MCPsやAPIに対応したCapCut代替のオープンソースかつクロスプラットフォームな動画編集ツール。",
   "kaankiziltug/logo-design-skill": "Claude、Gemini CLI、Codex等のAI向けに原則、SVG制作、テストツール、参照資料をまとめたロゴデザイン技能",
   "kajisho5/ffmpeg-skill": "Claude CodeやCursor等のコーディングエージェントでFFmpegによる動画編集をローカル実行するMCPツール",
+  "kaomei/explainer-video": "VoxやKurzgesagtなどの動画スタイルをThree.jsとCanvasで再現するClaude Code用スキル",
   "kazupon/gunshi": "人間やAIエージェントが利用するCLIの構築を支援するJavaScript向けコマンドラインライブラリ。",
   "kenryu42/cc-safety-net": "AIコーディングエージェントの実行前に破壊的なGitやファイル操作、機密アクセスを自動ブロックする事前ガードツール",
   "kevinpbuckley/VibeUE": "Unreal Engine向け「バイブコーディング」ツール",
