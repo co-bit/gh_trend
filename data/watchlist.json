@@ -7350,12 +7350,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "tuannvm",
-    "repo": "mcp-trino",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "PiaoyangGuohai1",
     "repo": "cli-anything-zotero",
     "first_seen": "2026-07-28",
@@ -29252,12 +29246,6 @@
   {
     "owner": "asheshgoplani",
     "repo": "agent-deck",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-code"
-  },
-  {
-    "owner": "tuannvm",
-    "repo": "codex-mcp-server",
     "first_seen": "2026-07-28",
     "source": "search:topic:claude-code"
   },
@@ -52406,6 +52394,174 @@
   {
     "owner": "pibotspace",
     "repo": "PiBot",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "cbingb666",
+    "repo": "115master",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "stlavocado",
+    "repo": "qanat",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ibm-foundation",
+    "repo": "AssetOpsBench",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "DaxPerera",
+    "repo": "after-effects-mcp",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "GetBusbar",
+    "repo": "busbar",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "loootai",
+    "repo": "looot",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "Lelu-ai",
+    "repo": "lelu",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "nexu-io",
+    "repo": "opentv",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "officecli",
+    "repo": "officedex",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "CharlieDreemur",
+    "repo": "Anyone3D",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "QuestMeet",
+    "repo": "questmeet-skill",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "zemul",
+    "repo": "wifi-optimizer",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Picomupassage",
+    "repo": "LLM-Context-Token-Compressor",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ritankarsaha",
+    "repo": "AgentReplay",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "abdel-darwish-27",
+    "repo": "bambu-cloud-mcp",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Jezue",
+    "repo": "fitatu_library",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "DDNdles",
+    "repo": "Better-DeepSeek-Harness",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "keicodex",
+    "repo": "rea-bridge",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "arvadio",
+    "repo": "arvadio",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:ai-agent-toolkit"
+  },
+  {
+    "owner": "Shaleyewedge34",
+    "repo": "Polymarket-Whale-Copy-Trader",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "PerfectionFormer",
+    "repo": "Claude-Codex-Multi-Agent-Runner",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "vbc-official",
+    "repo": "vn-tmdt-compliance",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "mrbusysky",
+    "repo": "ecu",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "jlwin",
+    "repo": "unslop_ai",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "HoneyMeta",
+    "repo": "geng-skills",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "tzzs",
+    "repo": "apple-design-skill",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "hejingzhouai",
+    "repo": "geminidock",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "AgriciDaniel",
+    "repo": "claude-shorts",
     "first_seen": "2026-12-17",
     "source": "search:topic:claude-code"
   }
