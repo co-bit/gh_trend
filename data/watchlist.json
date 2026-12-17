@@ -22398,12 +22398,6 @@
     "source": "search:topic:claude-skill"
   },
   {
-    "owner": "1596941391qq",
-    "repo": "EdgeKnowledge_Skill",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-skill"
-  },
-  {
     "owner": "furkancingoz",
     "repo": "aso-skill",
     "first_seen": "2026-07-28",
@@ -40836,12 +40830,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "thyron922",
-    "repo": "OmniTag-Forge",
-    "first_seen": "2026-10-03",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "adecubed",
     "repo": "gigamail",
     "first_seen": "2026-10-03",
@@ -41492,18 +41480,6 @@
   {
     "owner": "tbee6061-ctrl",
     "repo": "studio-live-window-capture",
-    "first_seen": "2026-10-08",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "yarik-contr",
-    "repo": "mcp-forge-studio-bridge",
-    "first_seen": "2026-10-08",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "Arther-hup",
-    "repo": "forge-context-engine",
     "first_seen": "2026-10-08",
     "source": "search:topic:model-context-protocol"
   },
@@ -50040,12 +50016,6 @@
     "source": "search:topic:claude-skill"
   },
   {
-    "owner": "hackerlolord",
-    "repo": "roblox-shorts-skill-suite",
-    "first_seen": "2026-12-01",
-    "source": "search:topic:claude-skill"
-  },
-  {
     "owner": "Zune2004",
     "repo": "diagramsmith",
     "first_seen": "2026-12-01",
@@ -52323,6 +52293,120 @@
     "owner": "open-kitty",
     "repo": "spec-kitty",
     "first_seen": "2026-12-16",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "supercorp-ai",
+    "repo": "supergateway",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "RevylAI",
+    "repo": "revyl-cli",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "AutomatestHQ",
+    "repo": "shaft",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "DeadInternetStudios",
+    "repo": "unslop-godot",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ZSeven-W",
+    "repo": "craft-flow",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "daugf2527",
+    "repo": "maiyulao-cad",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Isfhan",
+    "repo": "burger-api",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "snowfluke",
+    "repo": "snowgate",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "jordan-gibbs",
+    "repo": "prosode",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "hi-harness",
+    "repo": "hi-harness",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "nexu-io",
+    "repo": "opendesign-tv",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Carm1ne6",
+    "repo": "quant-strategies",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "TiElixir",
+    "repo": "blender-anything",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "borer-lol",
+    "repo": "borer",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "KiaroSama",
+    "repo": "Numera-Telegram-mcp",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "thanatos333",
+    "repo": "agent-hands-kit",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Onesoulmoon",
+    "repo": "Noesis",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "darrenprx",
+    "repo": "lolPing",
+    "first_seen": "2026-12-17",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "pibotspace",
+    "repo": "PiBot",
+    "first_seen": "2026-12-17",
     "source": "search:topic:claude-code"
   }
 ]
