@@ -27504,12 +27504,6 @@
     "source": "search:topic:claude-code"
   },
   {
-    "owner": "michaelshimeles",
-    "repo": "ralphy",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-code"
-  },
-  {
     "owner": "edison7009",
     "repo": "EchoBird",
     "first_seen": "2026-07-28",
@@ -52563,6 +52557,198 @@
     "owner": "AgriciDaniel",
     "repo": "claude-shorts",
     "first_seen": "2026-12-17",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "strelov1",
+    "repo": "freehire",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "web-casa",
+    "repo": "divemakeup",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "emperorclaw",
+    "repo": "emperorclaw",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "miqdadbadjuber",
+    "repo": "luna",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "polang233",
+    "repo": "dsh-plugin-index",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "yagobski",
+    "repo": "agentleak",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "rustyardorg",
+    "repo": "rustyard",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "jahala",
+    "repo": "tilth",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "stlavcd",
+    "repo": "qanat",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "hridaya423",
+    "repo": "kelvin",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "zpoint",
+    "repo": "vibe-seller",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ccarter01011",
+    "repo": "traxagent-plugin",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "andycungkrinx91",
+    "repo": "konoha",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "2182977liu-bit",
+    "repo": "awesome-ai-agent-learning",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "agentrail-co",
+    "repo": "agentrail",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "redditapis",
+    "repo": "redditapis-mcp",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "hamzafarooq",
+    "repo": "multi-agent-course",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "danielwh2",
+    "repo": "ply2d",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "fossasia",
+    "repo": "arnstack",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "lynote-ai",
+    "repo": "ai-study-agent",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "UcheKulkarni94",
+    "repo": "cinema-4d-2025",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Horace-Maxwell",
+    "repo": "factpack",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "imagine-art",
+    "repo": "CreativeWorkshop-for-Agents",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "retpara645",
+    "repo": "muse-paradox",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "AhmadHassan-BTed",
+    "repo": "MyAgentIsSchizophrenic",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "DanteboIz420",
+    "repo": "immersive-section-skill",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "nocodehack",
+    "repo": "animation-engine",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "210nacho",
+    "repo": "rhino-technical-drawing-skill",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "faisaln-source",
+    "repo": "slopsight",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "sherwinvishesh",
+    "repo": "Intelligent-Model-Router",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "fahniazz",
+    "repo": "claude-shorts-skills",
+    "first_seen": "2026-12-18",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "JJordan0C",
+    "repo": "owlr-ai",
+    "first_seen": "2026-12-18",
     "source": "search:topic:claude-code"
   }
 ]
