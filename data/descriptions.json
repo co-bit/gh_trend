@@ -121,6 +121,7 @@
   "SyncSo-Inc/syncso": "都市内の体験情報や日時・価格・予約リンクをAIエージェントにリアルタイムで提供するツール。",
   "TAJD/projektor": "Cloudflare Workersで動くWikiとJira風AIネイティブ課題追跡のセルフホスト型ツール",
   "Tencent/LoopForge": "CodeBuddy、Codex、Claude Codeをスクリプトと手動承認で連携させるセルフホスト型開発ワークフロー。",
+  "TiElixir/blender-anything": "スマホで撮影した映像から実寸大の空間をBlender内に再現し、計測や推測値のラベル付けを行うツール。",
   "Tiger3807861189/DeepSeek-V4-J-Space-Capability-Realization-Report": "J-SpaceによるDeepSeek V4 (Flash/Pro)の能力実現損失削減効果を示すベンチマーク報告書。",
   "Tiger3807861189/J-Space-Cognition-Suite-V3.6": "AnthropicのJ-space研究に基づくAI認知強化スキルJ-Space Cognition Suite V3.6",
   "VibeTensor/attestix": "DIDやW3C Verifiable Credentials、EU AI Actに適合するAIエージェント検証インフラ",
