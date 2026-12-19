@@ -52750,5 +52750,155 @@
     "repo": "owlr-ai",
     "first_seen": "2026-12-18",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "alokemajumder",
+    "repo": "Wazuh-MCP-Server",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Michaelzhao9",
+    "repo": "cms-harness",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "nekt0",
+    "repo": "free-trading-apis",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "the-omics-os",
+    "repo": "lobster",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "yushui2022",
+    "repo": "Moltskin-Browser",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "HarukiExplorer",
+    "repo": "tsubunova",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "bubu-brain-com",
+    "repo": "skills",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "dropshelf",
+    "repo": "dropshelf",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "alphadl",
+    "repo": "mesh-repair-mcp",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "gokalpgecekusu",
+    "repo": "artcraft-skills",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "alokemajumder",
+    "repo": "pfsense-mcp-server",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "PavelDemyanenko",
+    "repo": "mcp-skillguard",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "duozokker",
+    "repo": "bridge-anything",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "62656456",
+    "repo": "ai-film-skills",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "biTQ-m",
+    "repo": "awesome-antigravity-plugins",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Bndrwe",
+    "repo": "bob",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "amirfish1",
+    "repo": "ccc",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "hxmn",
+    "repo": "confed",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "aymendn",
+    "repo": "gw",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "STARDUSTLC666",
+    "repo": "dsh-cite",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Reider85",
+    "repo": "OryaSecurity",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "mshark1",
+    "repo": "audio-mcp",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "pblsketch",
+    "repo": "rubric-creator",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "polgarp",
+    "repo": "collage-design",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "dustinlyons",
+    "repo": "nixos-config",
+    "first_seen": "2026-12-19",
+    "source": "search:topic:claude-code"
   }
 ]
