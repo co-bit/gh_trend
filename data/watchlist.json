@@ -51282,12 +51282,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "raingracklegive",
-    "repo": "AI-Engineering-Workshop",
-    "first_seen": "2026-12-10",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "tensorpass",
     "repo": "aiconnect",
     "first_seen": "2026-12-10",
@@ -52899,6 +52893,162 @@
     "owner": "dustinlyons",
     "repo": "nixos-config",
     "first_seen": "2026-12-19",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "chen9965",
+    "repo": "shift",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Rimagination",
+    "repo": "scansci-pdf",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "crawlseo",
+    "repo": "crawlseo",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Sudhendra",
+    "repo": "pretrain-index",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Rimagination",
+    "repo": "instsci",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "tora-tool",
+    "repo": "tora",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "HarukiExplorer",
+    "repo": "TsubuNova",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "DidroAI",
+    "repo": "sap-ui-mcp",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "NousResearch",
+    "repo": "hermes-agent-self-evolution",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "FeijiangHan",
+    "repo": "PaperForge",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "AlpacaLabsLLC",
+    "repo": "skills-for-architects",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "ndragun92",
+    "repo": "gamedev-craft",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "reply-team",
+    "repo": "jason-ai",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "QinghongLin",
+    "repo": "paperdoctor",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "neokrasav4ik",
+    "repo": "aibrush",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ry-ops",
+    "repo": "unifi-mcp-server",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "wyzro",
+    "repo": "FreeFire-Apis",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Mustafa8522d",
+    "repo": "context-guardian",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "grayslawson",
+    "repo": "exile-mcp",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "PerseusArkouda",
+    "repo": "katopsis",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "zentesimal",
+    "repo": "faceless-youtube-video-creator-skill",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "iret77",
+    "repo": "ai-film-production",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "dastyar-io",
+    "repo": "Dastkhat-Writing-Skill",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "famfamfam",
+    "repo": "code-cartoon",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "ildargiv",
+    "repo": "city3d-skill",
+    "first_seen": "2026-12-20",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "ZSeven-W",
+    "repo": "op-studio",
+    "first_seen": "2026-12-20",
     "source": "search:topic:claude-code"
   }
 ]
