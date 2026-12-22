@@ -40524,12 +40524,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "Mattbusel",
-    "repo": "tokio-prompt-orchestrator",
-    "first_seen": "2026-10-01",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "projectmentor",
     "repo": "hive-mind",
     "first_seen": "2026-10-01",
@@ -40604,12 +40598,6 @@
   {
     "owner": "HasData",
     "repo": "hasdata-mcp",
-    "first_seen": "2026-10-01",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "Mattbusel",
-    "repo": "rust-crates",
     "first_seen": "2026-10-01",
     "source": "search:topic:llm-tools"
   },
@@ -51114,12 +51102,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "Pennantiehollow",
-    "repo": "Jasper-AI-Pro-Desktop-Setup-Full",
-    "first_seen": "2026-12-09",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "BeachDeckhandHollow",
     "repo": "LM-Studio-Setup",
     "first_seen": "2026-12-09",
@@ -51138,12 +51120,6 @@
     "source": "search:topic:llm-tools"
   },
   {
-    "owner": "Gridfebandage",
-    "repo": "Notegpt-Tool-Setup",
-    "first_seen": "2026-12-09",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "MetalFogString",
     "repo": "Leonardo-AI-Pro-Desktop-Full-Setup",
     "first_seen": "2026-12-09",
@@ -51152,12 +51128,6 @@
   {
     "owner": "Upgradekivolt",
     "repo": "SharpAI-Image-Video-Enhancer-Windows-Full-Setup",
-    "first_seen": "2026-12-09",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "TremorOctopusSwell",
-    "repo": "Comfyui-Desktop-Full-Windows-Setup",
     "first_seen": "2026-12-09",
     "source": "search:topic:llm-tools"
   },
@@ -52458,12 +52428,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "Picomupassage",
-    "repo": "LLM-Context-Token-Compressor",
-    "first_seen": "2026-12-17",
-    "source": "search:topic:llm-tools"
-  },
-  {
     "owner": "ritankarsaha",
     "repo": "AgentReplay",
     "first_seen": "2026-12-17",
@@ -53049,6 +53013,138 @@
     "owner": "ZSeven-W",
     "repo": "op-studio",
     "first_seen": "2026-12-20",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "darkzOGx",
+    "repo": "youtube-automation-agent",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ZhFahim",
+    "repo": "anchor",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "aglose",
+    "repo": "apksim",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "bmz404",
+    "repo": "ReelCue",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "liusheng22",
+    "repo": "wxkit",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Mars-CRM-Agent",
+    "repo": "OpenSkydive",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "bitvieworg",
+    "repo": "bitview",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "zenstory-ai",
+    "repo": "oh-story",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "xiaou61",
+    "repo": "Plugento",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "swcstudiospace",
+    "repo": "PumpDesk",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "cayden970207",
+    "repo": "nb3-pixel-scene-craft",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "JLSteenwyk",
+    "repo": "iris",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "systoai-design",
+    "repo": "astra-animation",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "MariosAdamidis",
+    "repo": "FORTHought",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "BPiroga",
+    "repo": "leboncoin-mcp",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Motionsites-AI",
+    "repo": "walk-in-skill",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "atharva557",
+    "repo": "teach-me-everything",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Derrick-Derrickson",
+    "repo": "aether",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "intiquesoftware",
+    "repo": "vet-this",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Ashutoshpanchall",
+    "repo": "Glyphmotion",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "EverMind-AI",
+    "repo": "EverOS",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "useagenthq",
+    "repo": "useagent",
+    "first_seen": "2026-12-22",
     "source": "search:topic:claude-code"
   }
 ]
