@@ -53146,5 +53146,209 @@
     "repo": "useagent",
     "first_seen": "2026-12-22",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Open-Source-Legal",
+    "repo": "OpenContracts",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "DevnorsAI",
+    "repo": "devnors-data-mcp",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "InditexTech",
+    "repo": "mcp-server-simulator-ios-idb",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "simonbenedict",
+    "repo": "win-cli-mcp-server",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "tonyzedginidze",
+    "repo": "svgdiagram",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ThinkFlowLab",
+    "repo": "openSkydive",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "renruyi",
+    "repo": "edge-search",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "thom-heinrich",
+    "repo": "piratecontextprotocol",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "dkedar7",
+    "repo": "fast_dash",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "datnvpnp",
+    "repo": "CatCut",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "xingkongliang",
+    "repo": "skills-manager",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "fahniazz",
+    "repo": "shorts-studio-skills",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "binkljinokef",
+    "repo": "rea",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Will-hxw",
+    "repo": "drawio-diagram-builder",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Inverx",
+    "repo": "Inverx-Lab",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "RowanSu",
+    "repo": "MultimodalAIHot-Hub",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "chen9965",
+    "repo": "skillblock",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Correr-Zhou",
+    "repo": "code2image-master",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "DevnorsAI",
+    "repo": "devnors-data-python",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Reider85",
+    "repo": "OryaObservability",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "dammar01",
+    "repo": "Exoma",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "sujay2306",
+    "repo": "mcp-orbit",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "radoxtech",
+    "repo": "deepseek-search-everywhere-mcp",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Aymendjmax",
+    "repo": "Resol-ui-motion-sound-skill",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "aimrdy",
+    "repo": "pixel-worlds",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Romeoonchain",
+    "repo": "recut",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "hackrloylord",
+    "repo": "roblox-shorts-skill-updated-v1.1",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Blazity",
+    "repo": "next-enterprise",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "paullarionov",
+    "repo": "claude-certified-architect",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "onecli",
+    "repo": "onecli",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "kokonut-labs",
+    "repo": "kokonutui",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Emanuele-web04",
+    "repo": "synara",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "openonion",
+    "repo": "connectonion",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "xuliang2024",
+    "repo": "lowb",
+    "first_seen": "2026-12-22",
+    "source": "search:topic:claude-code"
   }
 ]
