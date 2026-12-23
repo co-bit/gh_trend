@@ -480,6 +480,7 @@
   "shanraisshan/claude-code-best-practice": "Claude Codeでバイブコーディングからエージェント指向エンジニアリングへ移行するための実践ベストプラクティス集。",
   "shinshin86/mesh-avatar-studio": "コーディングエージェントとローカルエディタを使い、1枚のイラストを動く2Dメッシュアバターへ変換するツール。",
   "shinyobjectz/raea": "AI指示とReact・TypeScriptで動画や3D、ゲームを自身のGPUで描画するRust・Bevy製エンジン。",
+  "sickn33/agentic-awesome-skills": "Claude CodeやCursorなどのAI向けに、再利用可能なエージェントスキルの検索や導入を行う拡張機能。",
   "simbasjungles/free-my-tv": "Claude Codeで構築された、1ボタンで元に戻せるGoogle TV用の広告なしオープンソースホーム画面。",
   "simpsoka/zigzag": "SVGのミシン刺繍化、ステッチの視覚編集、MCP経由のAIデザイン作成に対応したMac/Windows向け刺繍ソフト",
   "sipyourdrink-ltd/bernstein": "Claude CodeなどのCLIコーディングエージェントを、再現可能に並列実行・監査する決定論的オーケストレーター",
