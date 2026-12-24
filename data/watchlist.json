@@ -10554,12 +10554,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "drhalto",
-    "repo": "agentmako",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "abhishekgahlot2",
     "repo": "codex-claude-bridge",
     "first_seen": "2026-07-28",
@@ -24476,12 +24470,6 @@
   {
     "owner": "shadysalman",
     "repo": "islamic-knowledge-skill",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:claude-skill"
-  },
-  {
-    "owner": "kingcharleslzy-ai",
-    "repo": "claude-code-deepseek-3p-parity-skill",
     "first_seen": "2026-07-28",
     "source": "search:topic:claude-skill"
   },
@@ -51180,12 +51168,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "441777523",
-    "repo": "gemini-local-master-hub",
-    "first_seen": "2026-12-10",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "alsnfoiaiofn",
     "repo": "niaom",
     "first_seen": "2026-12-10",
@@ -53409,6 +53391,126 @@
     "owner": "zyycn",
     "repo": "codex-proxy-rs",
     "first_seen": "2026-12-23",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "owl-client",
+    "repo": "quest-toad-for-sql-server-8",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "storizzi",
+    "repo": "notes-exporter",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "groundlens-dev",
+    "repo": "groundlens",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "j3lte",
+    "repo": "dutch-data",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "unrealm-ai",
+    "repo": "kikonow",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "847850277",
+    "repo": "postman-gpui",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "tradermonty",
+    "repo": "claude-trading-skills",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "xingrui7878-crypto",
+    "repo": "LokoSpace-AI-Desktop",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "futantan",
+    "repo": "agent-skills.md",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "nyosegawa",
+    "repo": "muse-talk",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "rc8s2242sr-cmd",
+    "repo": "writing-order",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "BobPotat0",
+    "repo": "MrGoose",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "cherywsu",
+    "repo": "geo-site-audit-bygemini",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "joenayer",
+    "repo": "computer-use-mini",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "aimrdy",
+    "repo": "dotta-experiments",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "aminulzisan",
+    "repo": "kinetic-reel-editor",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "dipqi",
+    "repo": "warganetizer",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "nocodehack",
+    "repo": "film-director",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "adaptyteam",
+    "repo": "paywall-expert",
+    "first_seen": "2026-12-24",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Johnson-Durui",
+    "repo": "Companion-Space",
+    "first_seen": "2026-12-24",
     "source": "search:topic:claude-code"
   }
 ]
