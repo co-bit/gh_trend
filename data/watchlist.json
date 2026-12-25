@@ -53436,12 +53436,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "xingrui7878-crypto",
-    "repo": "LokoSpace-AI-Desktop",
-    "first_seen": "2026-12-24",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "futantan",
     "repo": "agent-skills.md",
     "first_seen": "2026-12-24",
@@ -53511,6 +53505,222 @@
     "owner": "Johnson-Durui",
     "repo": "Companion-Space",
     "first_seen": "2026-12-24",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "DDDMUC",
+    "repo": "dsh-free-search",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Pomerado",
+    "repo": "pomerado",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "sceneview",
+    "repo": "sceneview",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "SXP-Simon",
+    "repo": "Panache",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "erickochen",
+    "repo": "purple",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Abomination81",
+    "repo": "magic-scraper",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "noqter",
+    "repo": "QUANT",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Ilhamyildiz62",
+    "repo": "make-mcp",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "nugroho-jose",
+    "repo": "mcp-hub",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "crngo",
+    "repo": "mcp-cli",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "banerjee-xin623",
+    "repo": "playwright-mcp",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "alekseevgrigory",
+    "repo": "mcp-inspector",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ftooling",
+    "repo": "fcode",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "muyang520",
+    "repo": "MuProbe-Agent",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "dilmithjone",
+    "repo": "ninjaone-mcp-katalan",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "moysesinsan23",
+    "repo": "clickup-full-bajaren",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "grimashevich",
+    "repo": "sweethome3d-mcp-server",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "realMatthewhsu",
+    "repo": "folkbench-mcp",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "tingaicompass",
+    "repo": "AI-Compass",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Haruhi764",
+    "repo": "SaturnCAD-Skill",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Forgta",
+    "repo": "guidance-ai",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "forgwe958",
+    "repo": "claude-code-cli",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "liromanov2002",
+    "repo": "agent-e",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Gingiris-1031",
+    "repo": "gingiris-skills",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Gitsolutions39",
+    "repo": "grok-cli",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "tse-wei-chen",
+    "repo": "hs-sql-agent",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "nburns",
+    "repo": "mac-control",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "thenavidm",
+    "repo": "threads-mcp-cli",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "FlightByte-dev",
+    "repo": "flightbyte-mcp",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Motionsites-AI",
+    "repo": "claude-skill",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Motionsites-AI",
+    "repo": "cinematic-scroll",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "LodyAI",
+    "repo": "Lody",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "crispens",
+    "repo": "fanqiecli",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "clipy-recorder",
+    "repo": "video-to-markdown",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "clipy-recorder",
+    "repo": "claude-code-screen-recorder",
+    "first_seen": "2026-12-25",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "clipy-recorder",
+    "repo": "claude-watch-video",
+    "first_seen": "2026-12-25",
     "source": "search:topic:claude-code"
   }
 ]
