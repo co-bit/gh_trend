@@ -513,6 +513,7 @@
   "tensorpass/aiconnect": "訪問者自身のChatGPTやClaudeアカウントでWebサイト上のAIチャットや検索を活用するOSSのSDK。",
   "thedotmack/claude-mem": "Claude Code等のAIエージェントの行動履歴を圧縮保存し、次回以降のセッションへ文脈を注入するツール。",
   "thetahealth/mirobody": "検査値、ウェアラブル、ゲノム等の健康データを収集・標準化しAIで推論を行うヘルスデータエンジン",
+  "thom-heinrich/piratecontextprotocol": "AIエージェントのリンクアクセスを利用し、SDKなしでLLMを自身の管理リソースと接続する通信プロトコルPCP。",
   "tiann/hapi": "CodexやClaude Code、Grok Build等のツールに対応し、場所を選ばずコーディングを行えるアプリ",
   "tigerless-labs/autoharness": "Claude Codeのセッションからスキルを抽出・更新し不用なものを自動削除する自己学習型スキルレイヤー",
   "tikalk/adlc-team-skills": "エンジニアリングチームに向けてAgentic SDLC（エージェント型開発手法）を提供するスキル集。",
