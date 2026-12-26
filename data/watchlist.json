@@ -3438,12 +3438,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "inkeep",
-    "repo": "agents",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "joey-zhou",
     "repo": "xiaozhi-esp32-server-java",
     "first_seen": "2026-07-28",
@@ -19148,12 +19142,6 @@
   {
     "owner": "SahilSelokar",
     "repo": "Tokensense",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:llm-tools"
-  },
-  {
-    "owner": "Backspace-me",
-    "repo": "sportscore-mcp",
     "first_seen": "2026-07-28",
     "source": "search:topic:llm-tools"
   },
@@ -53721,6 +53709,120 @@
     "owner": "clipy-recorder",
     "repo": "claude-watch-video",
     "first_seen": "2026-12-25",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Barca0412",
+    "repo": "Introduction-to-Quantitative-Finance",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "R-s0n",
+    "repo": "ars0n-framework-v2",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "KrisWuli006",
+    "repo": "k-graph-saas",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "EL4CTEO",
+    "repo": "shrink-anything",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "RinNguyens",
+    "repo": "vnlogos",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "ssesweb",
+    "repo": "local-mcp",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "heycupola",
+    "repo": "relic",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "yannelli",
+    "repo": "pi-rust",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "fuatcankoseoglu",
+    "repo": "unreal-api-mcp",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "suboss87",
+    "repo": "FDEOps",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "atharvamhaske",
+    "repo": "viral-hook-launch",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "cayden970207",
+    "repo": "pixel-barista",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "apstack",
+    "repo": "apcore-kit",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "cherywsu",
+    "repo": "geo-site-audit",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "effe-exe",
+    "repo": "ghost-studio",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "vavo",
+    "repo": "comfyui-codex",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "collabs-inc",
+    "repo": "collab-canvas",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "pingdotgg",
+    "repo": "t3os",
+    "first_seen": "2026-12-26",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "cloveric",
+    "repo": "tarobird",
+    "first_seen": "2026-12-26",
     "source": "search:topic:claude-code"
   }
 ]
