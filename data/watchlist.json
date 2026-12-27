@@ -53824,5 +53824,71 @@
     "repo": "tarobird",
     "first_seen": "2026-12-26",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "feder-cr",
+    "repo": "Jobs_Applier_AI_Agent",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "stormhop",
+    "repo": "kurlo",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Fluxdeskk",
+    "repo": "FluxDesk",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "kavachlabs",
+    "repo": "kavach",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "farrashaykar",
+    "repo": "AnywhereMCP",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "rasonyang",
+    "repo": "freesbc",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "mcncarl",
+    "repo": "yichen-research-skill",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "GitBolt",
+    "repo": "solathon",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "bighippoman",
+    "repo": "intercept-mcp",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ali2000hos",
+    "repo": "persian-writing",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Inginnng",
+    "repo": "EditHere",
+    "first_seen": "2026-12-27",
+    "source": "search:topic:claude-code"
   }
 ]
