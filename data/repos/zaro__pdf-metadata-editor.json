@@ -142,5 +142,11 @@
     "stars": 235,
     "hn_mentions": 0,
     "dependents": 64
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 234,
+    "hn_mentions": null,
+    "dependents": 64
   }
 ]

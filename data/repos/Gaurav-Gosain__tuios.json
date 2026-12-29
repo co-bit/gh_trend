@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-09-28",
-    "stars": 4188,
-    "hn_mentions": null,
-    "dependents": 0
-  },
-  {
-    "date": "2026-09-29",
-    "stars": 4307,
-    "hn_mentions": null,
-    "dependents": 0
-  },
-  {
     "date": "2026-09-30",
     "stars": 4413,
     "hn_mentions": 0,
@@ -482,6 +470,12 @@
   {
     "date": "2026-12-27",
     "stars": 7056,
+    "hn_mentions": 0,
+    "dependents": 0
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 7068,
     "hn_mentions": 0,
     "dependents": 0
   }

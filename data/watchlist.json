@@ -53890,5 +53890,191 @@
     "repo": "EditHere",
     "first_seen": "2026-12-27",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Albert-Weasker",
+    "repo": "niubigeo",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "FujiwaraChoki",
+    "repo": "supoclip",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "postalsys",
+    "repo": "emailengine",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "platonai",
+    "repo": "Browser4",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "classfang",
+    "repo": "ssh-mcp-server",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "sherwinvishesh",
+    "repo": "bungee",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "OrderG-X",
+    "repo": "dsh-design-studio",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "bborn",
+    "repo": "lewsnetter",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "MiohalationM",
+    "repo": "zteplus",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "nassim-arifette",
+    "repo": "mobile-runner",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "G-man3207",
+    "repo": "Hemoglobin",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "doudou0308",
+    "repo": "agent-docker-tools",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "fournarin",
+    "repo": "claymation",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "farrashaykar",
+    "repo": "not-just-x",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "r14dd",
+    "repo": "patent",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "lynote-ai",
+    "repo": "ai-study-guide-maker",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "JunyaoHu",
+    "repo": "academic-project-page-template-vue",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "n4wmachine",
+    "repo": "creator-distill",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Aero-by-AI",
+    "repo": "live-weights",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "basebandit",
+    "repo": "kai",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Vitruves",
+    "repo": "BareInference",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "lw-xiong",
+    "repo": "pycalc-pro",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "f",
+    "repo": "face-3d-skill",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Aymendjmax",
+    "repo": "Keyarc-ui-motion-video-skill",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "cheesesocrates",
+    "repo": "dopedesign",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "agentscope-ai",
+    "repo": "ReMe",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "LiteLoaderCC",
+    "repo": "LiteloaderCC",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "gabotechs",
+    "repo": "dep-tree",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jidouqie",
+    "repo": "goldcage",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "PatchSenator",
+    "repo": "capri-ai-desktop",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "AgentlyLabs",
+    "repo": "OpenFactory",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:claude-code"
   }
 ]
