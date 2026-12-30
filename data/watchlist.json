@@ -51528,12 +51528,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "Eruditi",
-    "repo": "CE-MCP-Plugin",
-    "first_seen": "2026-12-12",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "ArtJack",
     "repo": "verdict",
     "first_seen": "2026-12-12",
@@ -53544,30 +53538,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "nugroho-jose",
-    "repo": "mcp-hub",
-    "first_seen": "2026-12-25",
-    "source": "search:topic:mcp-server"
-  },
-  {
-    "owner": "crngo",
-    "repo": "mcp-cli",
-    "first_seen": "2026-12-25",
-    "source": "search:topic:mcp-server"
-  },
-  {
-    "owner": "banerjee-xin623",
-    "repo": "playwright-mcp",
-    "first_seen": "2026-12-25",
-    "source": "search:topic:mcp-server"
-  },
-  {
-    "owner": "alekseevgrigory",
-    "repo": "mcp-inspector",
-    "first_seen": "2026-12-25",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "ftooling",
     "repo": "fcode",
     "first_seen": "2026-12-25",
@@ -53618,18 +53588,6 @@
   {
     "owner": "Forgta",
     "repo": "guidance-ai",
-    "first_seen": "2026-12-25",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "forgwe958",
-    "repo": "claude-code-cli",
-    "first_seen": "2026-12-25",
-    "source": "search:topic:agent-skills"
-  },
-  {
-    "owner": "liromanov2002",
-    "repo": "agent-e",
     "first_seen": "2026-12-25",
     "source": "search:topic:agent-skills"
   },
@@ -54076,5 +54034,101 @@
     "repo": "OpenFactory",
     "first_seen": "2026-12-29",
     "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "andrew-babo",
+    "repo": "gflow4ai",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "superdesk-one",
+    "repo": "superdesk",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "GoogleCloudPlatform",
+    "repo": "genmedia-creative-studio",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "vostride",
+    "repo": "vostride",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "threews",
+    "repo": "three.ws",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "utazora",
+    "repo": "utazora",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "iamaanahmad",
+    "repo": "everything-muse",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "isac322",
+    "repo": "agent-kwin",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "agentsmith-tools",
+    "repo": "maintainer-agent",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "thinkrail",
+    "repo": "thinkrail",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "TracecatHQ",
+    "repo": "tracecat",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "LuoJiangYong",
+    "repo": "muse-video-skill",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "hhikr",
+    "repo": "endfield-ui-skill",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Baylel-Games",
+    "repo": "susuki",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "boraiks",
+    "repo": "illustrate",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "whp199",
+    "repo": "StasisArk",
+    "first_seen": "2026-12-29",
+    "source": "search:topic:llm-tools"
   }
 ]
