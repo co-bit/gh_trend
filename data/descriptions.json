@@ -1,4 +1,5 @@
 {
+  "0x0funky/agent-sprite-forge": "リクエストに基づき、2Dゲームアートやマップ、ブラウザ上で遊べるゲーム自体を生成するAgentスキル。",
   "0xK3vin/MegaMemory": "コーディングエージェント向け持続的ナレッジグラフと、セマンティック検索機能を備えたMCPサーバー。",
   "0xmariowu/AgentLint": "Claude Code、Codex、Cursorなどのエージェントハーネスで動作するリンターツール。",
   "1ay1/agentty": "任意のモデルに対応し、単一の静的バイナリで高速起動するターミナル用AIペアプログラミングツール。",
