@@ -37650,12 +37650,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "kennyzir",
-    "repo": "7deer_skills",
-    "first_seen": "2026-09-07",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "pc-style",
     "repo": "x-md",
     "first_seen": "2026-09-07",
@@ -52512,12 +52506,6 @@
     "source": "search:topic:agent-skills"
   },
   {
-    "owner": "UcheKulkarni94",
-    "repo": "cinema-4d-2025",
-    "first_seen": "2026-12-18",
-    "source": "search:topic:agent-skills"
-  },
-  {
     "owner": "Horace-Maxwell",
     "repo": "factpack",
     "first_seen": "2026-12-18",
@@ -53268,12 +53256,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "Roycarolyn4",
-    "repo": "quest-spotlight-for-sql-server-14",
-    "first_seen": "2026-12-23",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "1013503897",
     "repo": "jadx-headless-mcp",
     "first_seen": "2026-12-23",
@@ -53374,12 +53356,6 @@
     "repo": "codex-proxy-rs",
     "first_seen": "2026-12-23",
     "source": "search:topic:claude-code"
-  },
-  {
-    "owner": "owl-client",
-    "repo": "quest-toad-for-sql-server-8",
-    "first_seen": "2026-12-24",
-    "source": "search:topic:mcp-server"
   },
   {
     "owner": "storizzi",
@@ -54130,5 +54106,179 @@
     "repo": "StasisArk",
     "first_seen": "2026-12-29",
     "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "wiltodelta",
+    "repo": "remove-ai-watermarks",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "qusong0627",
+    "repo": "QuantMind",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "finalpi",
+    "repo": "wechat2tg",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "lusor-ai",
+    "repo": "phone-cli",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Fanglei-Liu",
+    "repo": "Sash",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "lusor-ai",
+    "repo": "blood-phone",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "naxhq",
+    "repo": "NexQ",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "Cloto-dev",
+    "repo": "CPersona",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "emidio-trancoso",
+    "repo": "advocacia-aberta",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "hjbaard",
+    "repo": "SolidWorks-MCP",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "wudahua",
+    "repo": "MCP_CREO_MechDog",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "DeadInternetStudios",
+    "repo": "wet-pixels",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "gokayfem",
+    "repo": "image-to-sculpt",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "haowjy",
+    "repo": "creative-writing-skills",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "xraymemory",
+    "repo": "shrooms.md",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "gokayfem",
+    "repo": "conceptual-smooth-rigging",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "jaredrhod",
+    "repo": "ai-marketing-skills",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Lum1104",
+    "repo": "video-to-skill",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "smmd999",
+    "repo": "product-design-rules",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "Tejo0507",
+    "repo": "anyface",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "digmore-ai",
+    "repo": "business-analyst",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "priaansh-gupta",
+    "repo": "beast-search",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "lq700212",
+    "repo": "MachineVisionSkill",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "ItBeSky",
+    "repo": "ecu",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "promptdriven",
+    "repo": "pdd",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "jaredrhod",
+    "repo": "fullstack-agent",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "Peteroooooooo",
+    "repo": "remote-control",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "thiagodmont",
+    "repo": "greeg",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "bubugx",
+    "repo": "lumo",
+    "first_seen": "2026-12-30",
+    "source": "search:topic:claude-code"
   }
 ]
