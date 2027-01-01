@@ -48,12 +48,6 @@
     "source": "search:topic:mcp-server"
   },
   {
-    "owner": "bytedance",
-    "repo": "UI-TARS-desktop",
-    "first_seen": "2026-07-27",
-    "source": "search:topic:mcp-server"
-  },
-  {
     "owner": "DeusData",
     "repo": "codebase-memory-mcp",
     "first_seen": "2026-07-27",
@@ -10934,12 +10928,6 @@
   {
     "owner": "ralforion",
     "repo": "orionbelt-analytics",
-    "first_seen": "2026-07-28",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
-    "owner": "Aayush9029",
-    "repo": "mcp-server",
     "first_seen": "2026-07-28",
     "source": "search:topic:model-context-protocol"
   },
@@ -35520,12 +35508,6 @@
     "source": "search:topic:model-context-protocol"
   },
   {
-    "owner": "KongFangXun",
-    "repo": "sofagent",
-    "first_seen": "2026-08-24",
-    "source": "search:topic:model-context-protocol"
-  },
-  {
     "owner": "zenstory-ai",
     "repo": "drama-skills",
     "first_seen": "2026-08-24",
@@ -53178,12 +53160,6 @@
     "source": "search:topic:claude-code"
   },
   {
-    "owner": "paullarionov",
-    "repo": "claude-certified-architect",
-    "first_seen": "2026-12-22",
-    "source": "search:topic:claude-code"
-  },
-  {
     "owner": "onecli",
     "repo": "onecli",
     "first_seen": "2026-12-22",
@@ -54279,6 +54255,144 @@
     "owner": "bubugx",
     "repo": "lumo",
     "first_seen": "2026-12-30",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "babysor",
+    "repo": "UniversalThroat",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "maiyulao-collective",
+    "repo": "maiyulao-cad",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "okou-ai",
+    "repo": "okou",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "seekr-osint",
+    "repo": "seekr",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "apmantza",
+    "repo": "pi-lens",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "NoizAI",
+    "repo": "skills",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "sunmodza",
+    "repo": "picgrep",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "NHTanvir",
+    "repo": "awesome-remote-mcp-servers",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "starlake-ai",
+    "repo": "qod",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "daymade",
+    "repo": "claude-code-skills",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "dylantarre",
+    "repo": "animation-principles",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "frankchu91",
+    "repo": "elemental-agent-skills",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "erick-hj010",
+    "repo": "muse-self-guide",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "sherman-yang",
+    "repo": "nvidia-nim-model-finder",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Mardhianto",
+    "repo": "Libre-Manga-Translator",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "zj895168-SHEEP",
+    "repo": "geminidock-win",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "kortix-ai",
+    "repo": "platinum",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "andreahaku",
+    "repo": "openscad_claude_skill",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "aimrdy",
+    "repo": "anime-characters",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Sebastian-2137",
+    "repo": "moi-przodkowie",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "jackspiluttini",
+    "repo": "espresso-pour-sim",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "Bndrwe",
+    "repo": "idea-generation",
+    "first_seen": "2026-12-31",
+    "source": "search:topic:claude-skill"
+  },
+  {
+    "owner": "LeoBernazzoli",
+    "repo": "co-op",
+    "first_seen": "2026-12-31",
     "source": "search:topic:claude-code"
   }
 ]
