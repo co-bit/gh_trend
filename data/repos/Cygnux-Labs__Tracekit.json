@@ -262,5 +262,11 @@
     "stars": 1007,
     "hn_mentions": 0,
     "dependents": 0
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 1010,
+    "hn_mentions": null,
+    "dependents": 0
   }
 ]

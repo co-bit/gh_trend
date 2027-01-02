@@ -46200,12 +46200,6 @@
     "source": "search:topic:claude-skill"
   },
   {
-    "owner": "hhx465453939",
-    "repo": "agent-taste-seed-system",
-    "first_seen": "2026-11-06",
-    "source": "search:topic:claude-skill"
-  },
-  {
     "owner": "tryatlas",
     "repo": "atlas",
     "first_seen": "2026-11-06",
@@ -54393,6 +54387,90 @@
     "owner": "LeoBernazzoli",
     "repo": "co-op",
     "first_seen": "2026-12-31",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "babysor",
+    "repo": "UniThroat",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "zzzgydi",
+    "repo": "verge",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "anymouschina",
+    "repo": "TapCanvas",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "madebyzan",
+    "repo": "knovum",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:mcp-server"
+  },
+  {
+    "owner": "hoodini",
+    "repo": "yuv-studio",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:model-context-protocol"
+  },
+  {
+    "owner": "nickhuuu",
+    "repo": "OfferBuddy",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "mojomast",
+    "repo": "open-higgsfield-skills",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:agent-skills"
+  },
+  {
+    "owner": "iamNCJ",
+    "repo": "MatDuet",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "wellmade-play",
+    "repo": "kimi-jailbreak-proxy",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "peternaf",
+    "repo": "business-analyst",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "Alexander-Senko",
+    "repo": "action_ai",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:llm-tools"
+  },
+  {
+    "owner": "qingchencloud",
+    "repo": "clawpanel",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "hindsightai",
+    "repo": "flywheel",
+    "first_seen": "2027-01-01",
+    "source": "search:topic:claude-code"
+  },
+  {
+    "owner": "xzx34",
+    "repo": "PaperDraw",
+    "first_seen": "2027-01-01",
     "source": "search:topic:claude-code"
   }
 ]
